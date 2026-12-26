@@ -1,0 +1,14 @@
+raw_data/
+venv/
+.venv/
+.env
+__pycache__/
+.ipynb_checkpoints/
+*.csv
+clean_data/
+brief_cache.json
+ai_log.csv
+analyst_decisions.csv
+ai_test_results.csv
+*.pyc
+merchant.pbix 
