@@ -11,4 +11,4 @@ ai_log.csv
 analyst_decisions.csv
 ai_test_results.csv
 *.pyc
-merchant.pbix 
+merchant.pbix
